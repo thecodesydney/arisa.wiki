@@ -5,7 +5,7 @@
 *  [Project Overview](https://github.com/thecodesydney/arisa/wiki/Project-Overview)
 
 **C. Project High Level Diagram**<br/>
-*  [Process Flow Diagram](https://gitlab.com/arisa-group/arisa/wikis/Project-High-Level-Diagram)
+*  [Process Flow Diagram](https://github.com/thecodesydney/arisa/wiki/Project-High-Level-Diagram)
 
 **D. About the modules**
 1. [Chatbot Module](https://gitlab.com/arisa-group/arisa/wikis/Chatbot-Module)
