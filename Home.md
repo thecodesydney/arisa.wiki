@@ -12,7 +12,7 @@
 2. [Chat ETL Module](https://github.com/thecodesydney/arisa/wiki/Chat-ETL-(Extract-Transform-Load)-Module)
 3. [Initial Responder Module](https://github.com/thecodesydney/arisa/wiki/Initial-Responder-Module)
 4. [Signup/Signin Module](https://github.com/thecodesydney/arisa/wiki/Signup-Signin-Module)
-5. [Reporting Module](https://gitlab.com/arisa-group/arisa/wikis/Reporting-Module)
+5. [Reporting Module](https://github.com/thecodesydney/arisa/wiki/Reporting-Module)
 
 **E. Models**<br/>
 *  [Database Schema](https://gitlab.com/arisa-group/arisa/wikis/Database-Schema)
