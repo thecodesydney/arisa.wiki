@@ -8,7 +8,7 @@
 *  [Process Flow Diagram](https://github.com/thecodesydney/arisa/wiki/Project-High-Level-Diagram)
 
 **D. About the modules**
-1. [Chatbot Module](https://gitlab.com/arisa-group/arisa/wikis/Chatbot-Module)
+1. [Chatbot Module](https://github.com/thecodesydney/arisa/wiki/Chatbot-Module)
 2. [Chat ETL Module](https://gitlab.com/arisa-group/arisa/wikis/Chat-ETL-(Extract-Transform-Load)-Module)
 3. [Initial Responder Module](https://gitlab.com/arisa-group/arisa/wikis/Initial-Responder-Module)
 4. [Signup/Signin Module](https://gitlab.com/arisa-group/arisa/wikis/Signup/Signin-Module)
