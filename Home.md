@@ -2,7 +2,7 @@
 *  [Steps on how to apply to study](https://github.com/thecodesydney/arisa/wiki/How-to-apply-to-study-in-Australia)
 
 **B. About the project**<br/>
-*  [Project Overview](https://gitlab.com/arisa-group/arisa/wikis/Project-Overview)
+*  [Project Overview](https://github.com/thecodesydney/arisa/wiki/Project-Overview)
 
 **C. Project High Level Diagram**<br/>
 *  [Process Flow Diagram](https://gitlab.com/arisa-group/arisa/wikis/Project-High-Level-Diagram)
