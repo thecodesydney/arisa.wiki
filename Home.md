@@ -1,5 +1,5 @@
 **A. How to apply to study in Australia**<br/>
-*  [Steps on how to apply to study](https://gitlab.com/arisa-group/arisa/wikis/How-to-apply-to-study-in-Australia)
+*  [Steps on how to apply to study](https://github.com/thecodesydney/arisa/wiki/How-to-apply-to-study-in-Australia)
 
 **B. About the project**<br/>
 *  [Project Overview](https://gitlab.com/arisa-group/arisa/wikis/Project-Overview)
