@@ -1,0 +1,3 @@
+**Chatbot Module** 
+<br/> 
+This is powered by Google Dialogflow. The chatbot module of the app will be deployed via a web app and FB messenger. This is the core of the project. We need to ensure that the bot has got all the data it needs for its training. We will also attempt to minimize broken dialogue during the initial inquiry and make sure the bot pretty much has the same knowledge or even better than a real human education agent. We will grab students email and phone at the end of the conversation.  
