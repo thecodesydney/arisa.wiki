@@ -1,0 +1,3 @@
+**Initial Responder Module**
+<br>
+After ingesting new potential student records in the table, the initial responder program will get all new entries from the students' database and email the summary of captured information back to the student with the auto-generated login/password to Arisa portal. In the same email, we will also inform the customer that once they managed to log in to Arisa's portal, they have the option to add more information and attachments. This can also be used on emailing stakeholders to alarm them of successful onboarding (sort of a heads up). 
