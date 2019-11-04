@@ -9,7 +9,7 @@
 
 **D. About the modules**
 1. [Chatbot Module](https://github.com/thecodesydney/arisa/wiki/Chatbot-Module)
-2. [Chat ETL Module](https://gitlab.com/arisa-group/arisa/wikis/Chat-ETL-(Extract-Transform-Load)-Module)
+2. [Chat ETL Module](https://github.com/thecodesydney/arisa/wiki/Chat-ETL-(Extract-Transform-Load)-Module)
 3. [Initial Responder Module](https://gitlab.com/arisa-group/arisa/wikis/Initial-Responder-Module)
 4. [Signup/Signin Module](https://gitlab.com/arisa-group/arisa/wikis/Signup/Signin-Module)
 5. [Reporting Module](https://gitlab.com/arisa-group/arisa/wikis/Reporting-Module)
